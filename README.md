@@ -12,6 +12,10 @@
 
 [Features](#features) · [Architecture](#architecture) · [Getting Started](#getting-started) · [Build & Release](#build--release)
 
+<br>
+
+<img src="docs/banner.jpg" width="840" alt="TaskNexus Mobile — All-in-One Utility Toolkit">
+
 </div>
 
 ---
