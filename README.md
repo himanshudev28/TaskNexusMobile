@@ -1,8 +1,22 @@
-# TaskNexus Mobile
+<div align="center">
 
-A comprehensive React Native productivity app built with Expo SDK 56, featuring tools for document processing, image manipulation, scheduling, and more.
+# 📱 TaskNexus Mobile
 
-## 🎯 Features
+**All-in-one Android utility & productivity toolkit — PDF tools, image tools, focus timers, budgets, and 20+ utilities.**
+
+[![React Native](https://img.shields.io/badge/React_Native-0.85.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactnative.dev/)
+[![Expo SDK](https://img.shields.io/badge/Expo-SDK_56-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Android](https://img.shields.io/badge/Android-SDK_24--36-3DDC84?style=for-the-badge&logo=android&logoColor=black)](#build--release)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge)](LICENSE)
+
+[Features](#features) · [Architecture](#architecture) · [Getting Started](#getting-started) · [Build & Release](#build--release)
+
+</div>
+
+---
+
+## Features
 
 ### Document Tools
 - **PDF Tools** — Merge, compress, split, organize, and convert PDFs
@@ -35,7 +49,18 @@ A comprehensive React Native productivity app built with Expo SDK 56, featuring 
 ### 20+ Additional Utilities
 Unit Converter, QR Code Generator, Text Tools, Dev Tools, Generators, DateTime Tools, Quick Links, SEO Tools, Code Editor, JSX Preview, Data Testing, Network Tools, RSS Reader, Signature Pad, and more.
 
-## 🏗️ Architecture
+## Architecture
+
+```mermaid
+flowchart LR
+    U["Android Device"] --> ER["Expo Router v3 (File-Based)"]
+    ER --> Z["Zustand App Store"]
+    ER --> PDF["PDF & Image Engines (pdf-lib / image-manipulator)"]
+    ER --> FS["File System & Media Library"]
+```
+
+<details>
+<summary><b>Tech stack & key dependencies</b></summary>
 
 ### Tech Stack
 - **Framework**: React Native 0.85.3
@@ -52,36 +77,7 @@ Unit Converter, QR Code Generator, Text Tools, Dev Tools, Generators, DateTime T
 - **Document Picking**: expo-document-picker
 - **Media Library**: expo-media-library/legacy
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js 18+
-- Expo CLI: `npm install -g expo-cli`
-- Android SDK or physical Android device
-
-### Installation
-
-```bash
-git clone https://github.com/himanshudev28/TaskNexusMobile.git
-cd TaskNexus-Mobile
-npm install
-```
-
-### Development
-
-```bash
-# Run on Android (development)
-npx expo run:android
-
-# Run on Android (release APK)
-npx expo run:android --variant release
-
-# Run with Metro Bundler
-npx expo start
-```
-
-## 📦 Key Dependencies
-
+### Key Dependencies
 - `expo`: ^56.0.0
 - `react-native`: ^0.85.3
 - `react-native-reanimated`: ^3.x
@@ -91,7 +87,24 @@ npx expo start
 - `expo-media-library`: ^16.x (legacy API)
 - `expo-image-manipulator`: ^12.x
 
-## 🎨 UI/UX Highlights
+</details>
+
+## Getting Started
+
+```bash
+git clone https://github.com/himanshudev28/TaskNexusMobile.git
+cd TaskNexusMobile
+npm install
+
+# Run on Android (dev)
+npx expo run:android
+
+# Or start Metro bundler
+npx expo start
+```
+
+<details>
+<summary><b>UI/UX highlights</b></summary>
 
 - **Responsive Design**: Adapts to all screen sizes
 - **Consistent Spacing**: 16px gutters, 8px component gaps
@@ -100,27 +113,19 @@ npx expo start
 - **Dark-aware Status Bar**: Transparent status bar with appropriate icon colors
 - **Download Modals**: Clear file save/share options after processing
 
-## 🔧 Build & Release
+</details>
+
+<details id="build--release">
+<summary><b>Build & release APK</b></summary>
 
 ```bash
-# Production build
-npx expo run:android --variant release
 
-# Generated APK location
-android/app/build/outputs/apk/release/app-release.apk
-
-# Target SDK: 36 | Min SDK: 24
-# ABI Filter: arm64-v8a
-```
-
-## 📝 License
-
-MIT License - Open source and free to use.
-
-## 📧 Contact
-
-- GitHub: [@himanshudev28](https://github.com/himanshudev28)
+</details>
 
 ---
 
-**Made with ❤️** — Last updated: 2026-06-21
+<div align="center">
+
+MIT License · Built by **[Himanshu Singh](https://github.com/himanshudev28)**
+
+</div>
